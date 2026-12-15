@@ -2,7 +2,7 @@
 
 package:
   name: opusfile
-  version: {{ version }}
+  version: "{{ version }}"
 
 source:
   url: https://ftp.osuosl.org/pub/xiph/releases/opus/opusfile-{{ version }}.tar.gz
